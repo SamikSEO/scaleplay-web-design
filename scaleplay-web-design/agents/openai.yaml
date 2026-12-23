@@ -1,0 +1,4 @@
+interface:
+  display_name: "ScalePlay Web Design"
+  short_description: "Design websites, decks and client documents"
+  default_prompt: "Use $scaleplay-web-design to build a responsive client website and a matching media kit, then check both for readability."
