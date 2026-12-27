@@ -3,7 +3,9 @@ name: scaleplay-web-design
 description: Design, implement, refine and audit bespoke responsive websites for ScalePlay and client projects. Use for premium portfolios, landing pages, marketing sites, editorial sites, website redesigns, reference-led art direction, animated galleries, typography, mobile layout fixes and requests to remove a generic AI-template look. Also use for branded proposals, case studies, media kits, slide decks, PDF carousels and editable client documents, especially when translating a website identity into print or slides.
 ---
 
-# ScalePlay Web Design
+# ScalePlay Design Intelligence v2.0
+
+Start with [the v2 runbook](V2.md). For new directions, use the sector presets and the requested client profile in design.py. Study supplied references before choosing rules. Use design.py resources with a task keyword to find relevant design libraries. Export an approved profile as DESIGN.md only inside a private client workspace on request. For motion consider motion.mjs. For reviews run design.py web or document, inspect the captures, correct confirmed issues within scope and compare a fresh report. Treat visual heuristics as prompts for judgment. Keep client files outside this distribution.
 
 For documents and presentations, read [Document design](references/documents.md). Apply the shared identity and hierarchy principles, then use the format-specific review in that guide. For websites, follow the workflow below. For mixed requests, share tokens but verify each medium separately.
 
