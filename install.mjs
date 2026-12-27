@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 const parents = new Map([['codex','.agents'],['claude','.claude'],['cursor','.cursor'],['antigravity','.agents']])
 const [tool, project] = process.argv.slice(2)
 const name = 'scaleplay-web-design'
-const files = ['SKILL.md','references/documents.md','agents/openai.yaml']
+const files = ['SKILL.md','references/documents.md','agents/openai.yaml','design.py','document_audit.py','audit.js','V2.md','motion.mjs','requirements.txt']
 try {
   if (!parents.has(tool) || !project || process.argv.length !== 4)
     throw Error('Usage: node install.mjs codex|claude|cursor|antigravity PROJECT_DIRECTORY')
@@ -27,7 +27,7 @@ try {
     writeFileSync(target,data[i],{flag:'wx'})
     if (!readFileSync(target).equals(data[i])) throw Error('Copy verification failed for ' + file)
   })
-  console.log('Verified three files in ' + dest + '. Open the project and run the README check.')
+  console.log('Verified nine files in ' + dest + '. Open the project and run the README check.')
 } catch (e) {
   console.error(e.code === 'EEXIST' ? 'Destination exists. Review it manually. No existing files replaced.' : e.message)
   process.exitCode = 1

@@ -1,4 +1,26 @@
-# ScalePlay Web Design
+# ScalePlay Design Intelligence v2.0
+
+**[Start with the v2 guide](scaleplay-web-design/V2.md)** · [Install with an agent](#install-with-a-coding-agent) · [Run the regression tests](test_v2.py)
+
+The compatible skill name remains `scaleplay-web-design`.
+
+| Task | What you get |
+| --- | --- |
+| Find resources | Search nine curated design directories with `python design.py resources` and export approved client briefs as DESIGN.md |
+| Choose a direction | Nine sector presets, private client profiles and a reference study workflow |
+| Review a website | Playwright screenshots, responsive measurements, text bounds and estimated contrast |
+| Challenge generic design | Review prompts for repeated grids, gradients and section structures |
+| Build motion | Optional GSAP, Lenis and Three.js helpers with motion preferences and cleanup |
+| Check documents | PDF page renders, PDF and PPTX geometry and cross-page typography checks |
+| Verify changes | Repeatable captures and a before/after report comparison |
+
+**Try it** after [setting up Python](scaleplay-web-design/V2.md#1-set-up-the-workbench) from the skill folder.
+
+```sh
+python design.py web http://localhost:3000 --out ../private-review
+```
+
+For existing v1 projects, first back up local customizations outside the discovery folder. Move the old skill out of the discovery folder, run the installer, then merge your changes. The installer never overwrites a skill. The review tools need a host with execution access. Chat-only use provides guidance.
 
 A portable design skill for websites and the client documents that accompany them. Start with a real audience, build around the strongest evidence, and check the finished work at reading size.
 
@@ -16,7 +38,7 @@ Copy the URL of this repository and include it with this prompt in your target p
 
 ## Local setup
 
-Clone this repository outside the client project using GitHub’s **Code** menu. From the cloned directory run **one** command below, replacing the last argument with an existing project directory. Requires Node.js 18 or newer. The installer copies three text files, refuses existing destinations and never calls the network. No package installation is needed.
+Clone this repository outside the client project using GitHub’s **Code** menu. From the cloned directory run **one** command below, replacing the last argument with an existing project directory. Requires Node.js 18 or newer. The installer copies nine files, refuses existing destinations and never calls the network. The copy step needs no additional packages.
 
 ```sh
 node install.mjs codex "/path/to/project"
@@ -42,13 +64,13 @@ Open **Skills → Import skills → GitHub**. Paste the public GitHub URL of the
 
 ## DeepSeek
 
-In chat, paste the [skill text](scaleplay-web-design/SKILL.md) before your brief. For document tasks include the [document guide](scaleplay-web-design/references/documents.md) too. With the [DeepSeek API](https://api-docs.deepseek.com/api/create-chat-completion/), put the reviewed workflow in a system message and the brief in a user message. If DeepSeek runs inside an editor, use that editor’s setup. Pasted context applies to the conversation.
+In chat, paste the [v2 guide](scaleplay-web-design/V2.md) and [skill text](scaleplay-web-design/SKILL.md) before your brief. For document tasks include the [document guide](scaleplay-web-design/references/documents.md) too. With the [DeepSeek API](https://api-docs.deepseek.com/api/create-chat-completion/), put the reviewed workflow in a system message and the brief in a user message. If DeepSeek runs inside an editor, use that editor’s setup. Pasted context applies to the conversation.
 
 > Apply ScalePlay Web Design to this HTML. Return the smallest CSS changes that keep the headline readable. Separate code observations from browser checks I still need to run.
 
 ## Emergent
 
-Start in the target project chat. Provide the two Markdown files as text or attachments where supported. If the agent can read the project files, point it to the copied folder. This method uses project context and assumes no native skill installer.
+Start in the target project chat. Provide SKILL.md, V2.md and references/documents.md as text or attachments where supported. If the agent can read the project files, point it to the copied folder. This method uses project context and assumes no native skill installer.
 
 > Read ScalePlay Web Design and the document guide. Keep the current framework and data connections. Build the portfolio and a matching printable media kit. Preview both at phone and desktop widths. Leave deployment to me.
 
